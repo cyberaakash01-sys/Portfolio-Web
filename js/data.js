@@ -33,7 +33,7 @@ window.PORTFOLIO_DATA = {
     web3formsAccessKey: "",
     socials: {
       github: "https://github.com/cyberaakash01-sys",
-      linkedin: "https://www.linkedin.com/in/aakash-samai-a68848395",
+      linkedin: "https://www.linkedin.com/in/aakash-samai-as18",
       twitter: "https://x.com/Akash_18s"
     }
   },
