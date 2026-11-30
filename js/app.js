@@ -337,16 +337,14 @@
             Inspect Architecture
           </button>
           <div class="project-ext-links">
-            ${
-              proj.github
-                ? `<a href="${escapeHtml(proj.github)}" target="_blank" rel="noopener noreferrer" class="icon-link" aria-label="GitHub repository for ${escapeHtml(proj.title)}">${ICONS.github} Code</a>`
-                : ""
-            }
-            ${
-              proj.demo
-                ? `<a href="${escapeHtml(proj.demo)}" target="_blank" rel="noopener noreferrer" class="icon-link" aria-label="Live demo for ${escapeHtml(proj.title)}">${ICONS.external} Live</a>`
-                : ""
-            }
+            ${proj.github
+            ? `<a href="${escapeHtml(proj.github)}" target="_blank" rel="noopener noreferrer" class="icon-link" aria-label="GitHub repository for ${escapeHtml(proj.title)}">${ICONS.github} Code</a>`
+            : ""
+          }
+            ${proj.demo
+            ? `<a href="${escapeHtml(proj.demo)}" target="_blank" rel="noopener noreferrer" class="icon-link" aria-label="Live demo for ${escapeHtml(proj.title)}">${ICONS.external} Live</a>`
+            : ""
+          }
           </div>
         </div>
       </article>`
@@ -468,7 +466,7 @@
         <div class="social-card-icon">${ICONS.linkedin}</div>
         <div>
           <strong>LinkedIn Profile</strong>
-          <small>linkedin.com/in/aakash-samai-a68848395</small>
+          <small>linkedin.com/in/aakash-samai-as18</small>
         </div>
       </div>
       ${ICONS.arrowUpRight}

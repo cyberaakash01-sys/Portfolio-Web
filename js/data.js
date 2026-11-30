@@ -75,7 +75,7 @@ window.PORTFOLIO_DATA = {
     "Artificial Intelligence & ML",
     "Backend & Database Engineering"
   ],
-  "Community": "Building Tech Builder @ College",
+  "Community": "Building Tech Builder @ Sushila Devi Bansal College",
   "Ambassador_prep": ["Google", "Microsoft"],
   "GitHub": "cyberaakash01-sys",
   "X": "@Akash_18s",
