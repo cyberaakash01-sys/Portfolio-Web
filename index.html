@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Aakash Samai — B.Tech CSE Student, AI & Backend Developer. Skilled in Python, SQL, PostgreSQL, Supabase, Firebase, and Machine Learning fundamentals." />
+  <meta name="theme-color" content="#06080d" />
+  <title>Aakash Samai — AI & Backend Developer</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles/main.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Ambient Neural Canvas -->
+  <canvas id="neuralCanvas" class="neural-canvas" aria-hidden="true"></canvas>
+
+  <!-- Sticky Navigation -->
+  <header class="site-header" id="siteHeader">
+    <nav class="nav-container" aria-label="Primary Navigation">
+      <a href="#hero" class="brand-logo" aria-label="Aakash Samai Home">
+        <span class="brand-mark">&lt;AS/&gt;</span>
+        <span class="brand-text" id="navBrandText">aakash.dev</span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+        <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+        <li><a href="#strengths" class="nav-link" data-section="strengths">Strengths</a></li>
+        <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+        <li><a href="#achievements" class="nav-link" data-section="achievements">Achievements</a></li>
+        <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button
+          type="button"
+          class="theme-toggle"
+          id="themeToggle"
+          aria-label="Toggle color theme"
+          title="Switch theme"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <a href="#contact" class="btn btn-sm btn-primary nav-cta">Connect</a>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menuToggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobileDrawer"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer" hidden>
+      <a href="#about" class="mobile-link">About &amp; Education</a>
+      <a href="#skills" class="mobile-link">Core Skills</a>
+      <a href="#strengths" class="mobile-link">Strengths</a>
+      <a href="#projects" class="mobile-link">Projects</a>
+      <a href="#achievements" class="mobile-link">Achievements</a>
+      <a href="#contact" class="mobile-link">Contact</a>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-content reveal-item">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span id="heroAvailability">Open to Internships, AI &amp; Backend Engineering Roles</span>
+          </div>
+
+          <p class="hero-eyebrow mono">
+            <span class="prompt-chevron">&gt;_</span>
+            <span id="rotatingRole" aria-live="polite">AI &amp; Backend Developer</span><span class="cursor-blink" aria-hidden="true">|</span>
+          </p>
+
+          <h1 class="hero-title" id="heroNameWrap">
+            Hi, I'm <span class="gradient-text" id="heroName">Aakash Samai</span>.<br />
+            <span class="hero-subheadline" id="heroHeadline">Building AI-driven solutions &amp; database-backed backend systems.</span>
+          </h1>
+
+          <p class="hero-summary" id="heroSummary"></p>
+
+          <div class="hero-cta-group">
+            <a href="#projects" class="btn btn-primary btn-glow">
+              <span>Explore Projects</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M5 12h14m-7-7 7 7-7 7"></path>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary">
+              <span>Contact Me</span>
+            </a>
+          </div>
+
+          <div class="hero-socials" id="heroSocials">
+            <!-- Populated dynamically -->
+          </div>
+        </div>
+
+        <!-- Interactive Live Terminal Card -->
+        <div class="hero-terminal-wrap reveal-item" style="--delay: 140ms">
+          <div class="terminal-card spotlight-card" id="terminalCard">
+            <div class="terminal-header">
+              <div class="terminal-dots" aria-hidden="true">
+                <span class="dot red"></span>
+                <span class="dot yellow"></span>
+                <span class="dot green"></span>
+              </div>
+              <div class="terminal-tabs" role="tablist" aria-label="Developer profile views" id="terminalTabs">
+                <!-- Populated dynamically -->
+              </div>
+            </div>
+            <div class="terminal-body">
+              <pre class="terminal-code" id="terminalCode" aria-live="polite"></pre>
+            </div>
+            <div class="terminal-footer mono">
+              <span class="terminal-status"><span class="pulse-mini"></span> status: active</span>
+              <span id="heroLocation">Indore, India · B.Tech CSE (2025–2029)</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Scroll Hint -->
+      <a href="#about" class="scroll-hint" aria-label="Scroll to About section">
+        <span class="scroll-mouse"></span>
+      </a>
+    </section>
+
+    <!-- About, Info & Education -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header reveal-item">
+          <span class="section-kicker mono">01 // SUMMARY, INFO &amp; EDUCATION</span>
+          <h2 class="section-title">Bridging <span class="gradient-text">AI &amp; ML</span> with Reliable Backend Engineering</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-narrative glass-card spotlight-card reveal-item">
+            <div id="aboutParagraphs" class="about-copy"></div>
+            <div class="about-highlights">
+              <div class="highlight-chip">
+                <span class="chip-label mono">CORE DOMAIN</span>
+                <strong>AI/ML + Backend &amp; Databases</strong>
+              </div>
+              <div class="highlight-chip">
+                <span class="chip-label mono">CS FOUNDATION</span>
+                <strong>Python · C++ · DSA · OOP · SQL</strong>
+              </div>
+            </div>
+
+            <div class="education-block">
+              <h3 class="edu-heading mono">EDUCATION TIMELINE</h3>
+              <div class="edu-list" id="educationList">
+                <!-- Populated dynamically -->
+              </div>
+            </div>
+          </div>
+
+          <div class="metrics-grid" id="metricsGrid">
+            <!-- Animated KPI counters populated dynamically -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Skills & Architecture Flow -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header reveal-item">
+          <span class="section-kicker mono">02 // CORE SKILLS &amp; TECH STACK</span>
+          <h2 class="section-title">AI Concepts Meet <span class="gradient-text">Database &amp; Backend Craft</span></h2>
+          <p class="section-subtitle">
+            Hands-on experience across Python, SQL, PostgreSQL, Supabase, Firebase, Generative AI concepts, and Core CS fundamentals.
+          </p>
+        </div>
+
+        <!-- System Pipeline Visualizer -->
+        <div class="pipeline-card glass-card reveal-item" aria-label="AI and Backend Application Workflow">
+          <div class="pipeline-label mono">TYPICAL AI + BACKEND APPLICATION WORKFLOW</div>
+          <div class="pipeline-track">
+            <div class="pipeline-node">
+              <span class="node-tag mono">01</span>
+              <strong>Client Interface</strong>
+              <small>Streamlit · Web UI · Tkinter</small>
+            </div>
+            <div class="pipeline-connector" aria-hidden="true"><span class="flow-pulse"></span></div>
+            <div class="pipeline-node">
+              <span class="node-tag mono">02</span>
+              <strong>Python Backend</strong>
+              <small>CRUD · SQLAlchemy · OOP</small>
+            </div>
+            <div class="pipeline-connector" aria-hidden="true"><span class="flow-pulse"></span></div>
+            <div class="pipeline-node highlight-node">
+              <span class="node-tag mono">03</span>
+              <strong>AI &amp; Analytics</strong>
+              <small>GenAI · ML · Pandas</small>
+            </div>
+            <div class="pipeline-connector" aria-hidden="true"><span class="flow-pulse"></span></div>
+            <div class="pipeline-node">
+              <span class="node-tag mono">04</span>
+              <strong>Database Layer</strong>
+              <small>PostgreSQL · MySQL · Firebase</small>
+            </div>
+            <div class="pipeline-connector" aria-hidden="true"><span class="flow-pulse"></span></div>
+            <div class="pipeline-node">
+              <span class="node-tag mono">05</span>
+              <strong>Insights &amp; Hosting</strong>
+              <small>Reports · Matplotlib · Cloud</small>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive Skill Filter Tabs -->
+        <div class="filter-bar reveal-item" id="skillFilterBar" role="tablist" aria-label="Filter skills by category">
+          <!-- Populated dynamically -->
+        </div>
+
+        <!-- Skills Grid -->
+        <div class="skills-grid" id="skillsGrid">
+          <!-- Populated dynamically -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Strengths Section -->
+    <section id="strengths" class="section">
+      <div class="container">
+        <div class="section-header reveal-item">
+          <span class="section-kicker mono">03 // ENGINEERING STRENGTHS</span>
+          <h2 class="section-title">How I Solve <span class="gradient-text">Real Problems</span></h2>
+          <p class="section-subtitle">
+            Strengths shaped by database engineering, AI/ML exploration, and competitive hackathon execution.
+          </p>
+        </div>
+
+        <div class="strengths-grid" id="strengthsGrid">
+          <!-- Populated dynamically -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header reveal-item">
+          <span class="section-kicker mono">04 // FEATURED PROJECTS</span>
+          <h2 class="section-title">Deployed Apps &amp; <span class="gradient-text">Systems</span></h2>
+          <p class="section-subtitle">
+            Click any project to inspect its workflow architecture, database design, live deployment, or GitHub repository.
+          </p>
+        </div>
+
+        <div class="filter-bar reveal-item" id="projectFilterBar" role="tablist" aria-label="Filter projects by domain">
+          <!-- Populated dynamically -->
+        </div>
+
+        <div class="projects-grid" id="projectsGrid">
+          <!-- Populated dynamically -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Achievements & Milestones -->
+    <section id="achievements" class="section">
+      <div class="container">
+        <div class="section-header reveal-item">
+          <span class="section-kicker mono">05 // ACHIEVEMENTS &amp; MILESTONES</span>
+          <h2 class="section-title">Hackathons, Impact &amp; <span class="gradient-text">Milestones</span></h2>
+        </div>
+
+        <div class="timeline" id="achievementsTimeline">
+          <!-- Populated dynamically -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Profiles -->
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        <div class="section-header reveal-item">
+          <span class="section-kicker mono">06 // CONTACT &amp; PROFILES</span>
+          <h2 class="section-title">Let's Connect &amp; <span class="gradient-text">Build Together</span></h2>
+          <p class="section-subtitle">
+            Reach out for AI/ML internships, Python &amp; SQL backend collaborations, or hackathon teams.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-profiles reveal-item">
+            <div class="glass-card spotlight-card email-card">
+              <span class="mono chip-label">DIRECT EMAIL &amp; PHONE</span>
+              <div class="email-row">
+                <a href="mailto:tumpasamai7@gmail.com" id="contactEmailLink" class="email-address">tumpasamai7@gmail.com</a>
+                <button type="button" class="btn btn-sm btn-secondary" id="copyEmailBtn" aria-label="Copy email address">
+                  Copy
+                </button>
+              </div>
+              <div class="phone-row">
+                <a href="tel:+918602887719" id="contactPhoneLink" class="phone-number mono">+91 8602887719</a>
+                <button type="button" class="btn btn-sm btn-secondary" id="copyPhoneBtn" aria-label="Copy phone number">
+                  Copy
+                </button>
+              </div>
+              <p class="muted-note">Indore, Madhya Pradesh · Open to remote &amp; on-site opportunities.</p>
+            </div>
+
+            <div class="social-cards" id="contactSocialCards">
+              <!-- GitHub & LinkedIn cards populated dynamically -->
+            </div>
+          </div>
+
+          <form class="glass-card spotlight-card contact-form reveal-item" id="contactForm" novalidate>
+            <h3 class="form-title">Send a Quick Message</h3>
+            <div class="form-row">
+              <div class="field-group">
+                <label for="senderName">Your Name</label>
+                <input type="text" id="senderName" name="name" placeholder="e.g. Ananya Verma" autocomplete="name" required />
+              </div>
+              <div class="field-group">
+                <label for="senderEmail">Email Address</label>
+                <input type="email" id="senderEmail" name="email" placeholder="you@company.com" autocomplete="email" required />
+              </div>
+            </div>
+            <div class="field-group">
+              <label for="senderSubject">Subject</label>
+              <input type="text" id="senderSubject" name="subject" placeholder="Internship / AI-Backend Project" required />
+            </div>
+            <div class="field-group">
+              <label for="senderMessage">Message</label>
+              <textarea id="senderMessage" name="message" rows="4" placeholder="Tell me about the opportunity or project..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-glow submit-btn" id="submitMsgBtn">
+              <span>Send Message</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7z"></path>
+              </svg>
+            </button>
+            <p class="form-status" id="formStatus" role="status" aria-live="polite" hidden></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="mono footer-copy">&copy; <span id="footerYear"></span> <span id="footerName">Aakash Samai</span> · B.Tech CSE · AI &amp; Backend Developer</p>
+      <div class="footer-links" id="footerLinks">
+        <!-- Populated dynamically -->
+      </div>
+    </div>
+  </footer>
+
+  <!-- Accessible Native Project Details Modal -->
+  <dialog id="projectDialog" class="project-dialog" aria-labelledby="dialogTitle">
+    <div class="dialog-surface">
+      <div class="dialog-header">
+        <div>
+          <span class="mono dialog-kicker" id="dialogCategory">SYSTEM ARCHITECTURE</span>
+          <h3 id="dialogTitle" class="dialog-title"></h3>
+        </div>
+        <button type="button" class="dialog-close" id="dialogCloseBtn" aria-label="Close project details">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M18 6 6 18M6 6l12 12"></path>
+          </svg>
+        </button>
+      </div>
+      <div class="dialog-body">
+        <p id="dialogSummary" class="dialog-summary"></p>
+        <div class="dialog-impact" id="dialogImpact"></div>
+        <div class="dialog-section">
+          <h4 class="mono">WORKFLOW &amp; ENGINEERING HIGHLIGHTS</h4>
+          <ul id="dialogArchList" class="dialog-arch-list"></ul>
+        </div>
+        <div class="dialog-section">
+          <h4 class="mono">TECH STACK</h4>
+          <div id="dialogStack" class="tag-list"></div>
+        </div>
+      </div>
+      <div class="dialog-footer" id="dialogLinks"></div>
+    </div>
+  </dialog>
+
+  <!-- Floating WhatsApp Direct Chat Button -->
+  <a
+    href="https://wa.me/918602887719?text=Hi%20Aakash%2C%20I%20visited%20your%20portfolio%20and%20would%20like%20to%20connect!"
+    id="whatsappFab"
+    class="whatsapp-fab"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Message Aakash on WhatsApp"
+    title="Chat on WhatsApp"
+  >
+    <span class="whatsapp-tooltip">Chat on WhatsApp</span>
+    <svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true">
+      <path d="M16.01 3.2c-7.07 0-12.8 5.73-12.8 12.8 0 2.26.59 4.47 1.71 6.41L3.1 29.06l6.81-1.79a12.76 12.76 0 0 0 6.1 1.55h.01c7.07 0 12.8-5.73 12.8-12.8 0-3.42-1.33-6.64-3.75-9.05A12.71 12.71 0 0 0 16.01 3.2Zm7.44 18.21c-.31.88-1.82 1.68-2.53 1.79-.64.1-1.45.14-2.34-.15-.54-.17-1.23-.4-2.12-.78-3.73-1.61-6.16-5.37-6.35-5.62-.19-.25-1.52-2.02-1.52-3.85 0-1.83.96-2.73 1.3-3.1.34-.37.75-.46 1-.46.25 0 .5 0 .72.01.23.01.54-.09.85.65.31.75 1.07 2.61 1.16 2.8.09.19.16.41.03.66-.12.25-.19.41-.37.62-.19.22-.39.49-.56.65-.19.19-.38.39-.16.77.22.37.97 1.6 2.09 2.6 1.44 1.28 2.65 1.68 3.02 1.87.37.19.59.16.81-.09.22-.25.93-1.09 1.18-1.46.25-.37.5-.31.84-.19.34.12 2.18 1.03 2.55 1.22.37.19.62.28.71.43.09.16.09.9-.22 1.78Z"/>
+    </svg>
+  </a>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
