@@ -79,7 +79,7 @@ window.PORTFOLIO_DATA = {
   "Ambassador_prep": ["Google", "Microsoft"],
   "GitHub": "cyberaakash01-sys",
   "X": "@Akash_18s",
-  "LinkedIn": "aakash-samai-a68848395"
+  "LinkedIn": "aakash-samai-as18"
 }`,
     "stack.yaml": `ai_and_data:
   - Generative AI Concepts, ML Fundamentals
