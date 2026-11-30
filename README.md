@@ -114,9 +114,6 @@ The development process involved defining the portfolio requirements, generating
 
 AI-assisted development was used as a productivity tool while the project configuration, content, integration, testing, and deployment were handled as part of the development workflow.
 
-## Deployement
-Vercel
-
 ## Deploy on Vercel
 
 1. Push this folder to a GitHub repository.
@@ -134,5 +131,4 @@ B.Tech Computer Science & Engineering | AI & Backend Development
 - Portfolio: [aakashportfolioweb.vercel.app](https://aakashportfolioweb.vercel.app/)
 
 ---
-
-*Built with curiosity, AI assistance, and a passion for creating real-world solutions.*
+*Built with curiosity, AI assistance and a passion for creating real-world solutions.*
