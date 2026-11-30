@@ -36,7 +36,7 @@ https://aakashportfolioweb.vercel.app/
 ![Projects](assets/Projects.png)
 
 ### Achievements page
-![Achievements](assets/Achievements.png)
+![Achievements](assets/Achievement.png)
 
 ## Tech Stack
 - HTML5
