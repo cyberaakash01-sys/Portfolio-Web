@@ -530,27 +530,57 @@
     }
 
     try {
-      const response = await fetch(`https://formsubmit.co/ajax/${encodeURIComponent(profile.email)}`, {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-          Accept: "application/json"
-        },
-        body: JSON.stringify({
-          name,
-          email,
-          subject,
-          message,
-          _subject: `[Portfolio] ${subject}`,
-          _replyto: email,
-          _template: "table",
-          _captcha: "false"
-        })
-      });
+      let ok = false;
+      let serverMsg = "";
 
-      const result = await response.json().catch(() => ({}));
-      if (!response.ok || (result.success !== "true" && result.success !== true)) {
-        throw new Error(result.message || "Unable to send email right now.");
+      if (profile.web3formsAccessKey) {
+        const response = await fetch("https://api.web3forms.com/submit", {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+            Accept: "application/json"
+          },
+          body: JSON.stringify({
+            access_key: profile.web3formsAccessKey,
+            name,
+            email,
+            subject: `[Portfolio] ${subject}`,
+            message,
+            from_name: "Aakash Portfolio"
+          })
+        });
+        const result = await response.json().catch(() => ({}));
+        ok = response.ok && Boolean(result.success);
+        serverMsg = result.message || "";
+      } else {
+        if (window.location.protocol === "file:") {
+          throw new Error("Browser blocks direct form API requests from file://. Run via localhost/Vercel or use your email app.");
+        }
+
+        const response = await fetch(`https://formsubmit.co/ajax/${encodeURIComponent(profile.email)}`, {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+            Accept: "application/json"
+          },
+          body: JSON.stringify({
+            name,
+            email,
+            subject,
+            message,
+            _subject: `[Portfolio] ${subject}`,
+            _replyto: email,
+            _template: "table"
+          })
+        });
+
+        const result = await response.json().catch(() => ({}));
+        ok = response.ok && (result.success === "true" || result.success === true);
+        serverMsg = result.message || "";
+      }
+
+      if (!ok) {
+        throw new Error(serverMsg || "Unable to send email right now.");
       }
 
       showToast("Message sent directly to Aakash's email!");
@@ -560,12 +590,26 @@
         formStatus.hidden = false;
       }
       contactForm.reset();
-    } catch {
-      showToast("Direct send unavailable here — use the email fallback link.");
-      if (formStatus) {
-        formStatus.innerHTML = `Could not send directly (if testing offline or on file://). <a href="${mailtoUrl}">Click here to send via your email app</a> or message on WhatsApp.`;
-        formStatus.classList.add("error");
-        formStatus.hidden = false;
+    } catch (err) {
+      const msg = String(err?.message || "");
+      const needsActivation = /activat/i.test(msg);
+
+      if (needsActivation) {
+        showToast("Activation email sent to Aakash's Gmail!");
+        if (formStatus) {
+          formStatus.textContent =
+            "One-time setup: A confirmation email was sent to tumpasamai7@gmail.com. Open it and click 'Activate Form', then resend!";
+          formStatus.classList.add("success");
+          formStatus.hidden = false;
+        }
+      } else {
+        showToast("Could not send directly — see details below.");
+        if (formStatus) {
+          const reason = msg ? `${escapeHtml(msg)} ` : "";
+          formStatus.innerHTML = `${reason}<a href="${mailtoUrl}">Click here to send via your email app</a> or message on WhatsApp.`;
+          formStatus.classList.add("error");
+          formStatus.hidden = false;
+        }
       }
     } finally {
       submitMsgBtn.disabled = false;

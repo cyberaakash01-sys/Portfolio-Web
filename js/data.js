@@ -28,6 +28,9 @@ window.PORTFOLIO_DATA = {
     phone: "+91 8602887719",
     phoneRaw: "8602887719",
     email: "tumpasamai7@gmail.com",
+    // Optional: get a free key at https://web3forms.com (works on localhost & Vercel).
+    // Leave empty "" to use FormSubmit (works once hosted on a live URL like Vercel).
+    web3formsAccessKey: "",
     socials: {
       github: "https://github.com/cyberaakash01-sys",
       linkedin: "https://www.linkedin.com/in/aakash-samai-a68848395",
