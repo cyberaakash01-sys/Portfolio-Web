@@ -65,6 +65,7 @@ Key objectives:
 - Maintain a portfolio that can evolve alongside my technical growth.
 
 ## Project Structure
+```bash
 Portfolio-Web/
 │
 ├── index.html
@@ -84,7 +85,7 @@ Portfolio-Web/
 │   └── projects.png
 │
 └── README.md
-
+```
 
 | File / Directory | Description |
 |---|---|
