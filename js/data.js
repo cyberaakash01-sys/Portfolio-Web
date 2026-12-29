@@ -8,25 +8,26 @@ window.PORTFOLIO_DATA = {
   profile: {
     name: "Aakash Samai",
     brandTag: "Aakash.dev",
-    roleTitle: "B.Tech CSE Student · AI & Backend Developer",
+    roleTitle: "B.Tech CSE Student · Aspiring AI & Backend Engineer",
     rotatingRoles: [
-      "AI & Backend Developer",
-      "Python & SQL Systems Builder",
-      "B.Tech CSE · BGI Hackathon 2K26 Runner-Up",
-      "Database & Workflow Engineer"
+      "Aspiring AI & Backend Engineer",
+      "FastAPI, Python & SQL Systems Builder",
+      "Text-to-SQL & Full-Stack AI Developer",
+      "B.Tech CSE · BGI Hackathon 2K26 Runner-Up"
     ],
-    availability: "Open to Internships, AI & Backend Engineering Roles",
+    availability: "Open to Internships & Entry-Level AI, Backend & Data Roles",
     location: "Indore, India · B.Tech CSE (2025–2029)",
-    headline: "Building AI-driven solutions & database-backed backend systems.",
+    headline: "Building full-stack AI applications & resilient backend systems.",
     summary:
-      "B.Tech Computer Science student with hands-on experience in Python, SQL, and database-driven application development. Focused on Artificial Intelligence, Machine Learning, and Backend Development—combining strong DSA/OOP fundamentals with real-world deployment.",
+      "Computer Science undergraduate who builds full-stack and AI-powered applications from scratch—from database design and FastAPI backend APIs to responsive user interfaces. Experienced in shipping under hackathon pressure with a 2nd-place finish among 600+ teams.",
     aboutExtended: [
-      "I am a Computer Science Engineering undergraduate at Sushila Devi Bansal College of Technology (2025–2029, 7.81 CGPA in 1st year) with a deep interest in Artificial Intelligence, Machine Learning, and scalable Backend Architecture.",
-      "Skilled in Python, C++, MySQL, PostgreSQL, Supabase, Firebase, and data analytics with Pandas & Matplotlib. I enjoy shipping production-hosted applications across Vercel, Firebase Hosting, and Streamlit Cloud—and proved my teamwork by securing 2nd Place among 600+ teams (2,800+ participants) at BGI Hackathon 2K26 with Team TraceForce.",
-      "Beyond coursework, I am building the Tech Builder student community at my college to help peers learn AI and backend development, actively preparing for Google & Microsoft Student Ambassador programs, and participating in developer conferences and tech fests such as GDG Indore 2026."
+      "I am a Computer Science Engineering undergraduate at Sushila Devi Bansal College of Technology (2025–2029, 7.81 CGPA in 1st year) focused on Artificial Intelligence, Backend Engineering, and Data Engineering—looking for internships and entry-level engineering roles.",
+      "Skilled in Python, C++, SQL, FastAPI, React, MySQL, PostgreSQL, AWS RDS, Supabase, Firebase, and Cloud Firestore. I build end-to-end systems like QURA AI (Text-to-SQL with read-only SQL guardrails on AWS EC2 for AWS Winter Hacks 2026) and secured 2nd Place among 600+ teams (2,800+ participants) at BGI Hackathon 2K26 with Team TraceForce.",
+      "Beyond coursework, I am building the Tech Builder student community at my college to help peers learn AI and backend development, actively preparing for Google & Microsoft Student Ambassador programs, and participating in developer events such as GDG Indore 2026."
     ],
-    phone: "+91 8602887719",
+    phone: "",
     phoneRaw: "8602887719",
+    showPhoneInContact: false,
     email: "tumpasamai7@gmail.com",
     // Optional: get a free key at https://web3forms.com (works on localhost & Vercel).
     // Leave empty "" to use FormSubmit (works once hosted on a live URL like Vercel).
@@ -42,7 +43,7 @@ window.PORTFOLIO_DATA = {
     { value: 2, suffix: "nd", label: "BGI Hackathon 2K26 (600+ Teams)", decimals: 0 },
     { value: 2800, suffix: "+", label: "Hackathon Participants Competed", decimals: 0 },
     { value: 7.81, suffix: "", label: "B.Tech CSE CGPA (1st Year)", decimals: 2 },
-    { value: 3, suffix: "+", label: "Deployed DB & AI Projects", decimals: 0 }
+    { value: 4, suffix: "+", label: "Deployed AI, DB & Backend Apps", decimals: 0 }
   ],
 
   education: [
@@ -75,6 +76,7 @@ window.PORTFOLIO_DATA = {
     "Artificial Intelligence & ML",
     "Backend & Database Engineering"
   ],
+  "Latest_Build": "QURA AI (Text-to-SQL on AWS EC2)",
   "Community": "Building Tech Builder @ Sushila Devi Bansal College",
   "Ambassador_prep": ["Google", "Microsoft"],
   "GitHub": "cyberaakash01-sys",
@@ -82,22 +84,24 @@ window.PORTFOLIO_DATA = {
   "LinkedIn": "aakash-samai-as18"
 }`,
     "stack.yaml": `ai_and_data:
-  - Generative AI Concepts, ML Fundamentals
-  - Pandas, Matplotlib, Streamlit
+  - Generative AI, Text-to-SQL, SQL Guardrails
+  - Pandas, Matplotlib, ML Fundamentals
 
 backend_and_databases:
-  - Python, SQLAlchemy, C++, C
-  - PostgreSQL, MySQL, Supabase, Firebase
+  - Python, FastAPI, REST APIs, SQLAlchemy
+  - PostgreSQL, MySQL, AWS RDS
+  - Supabase, Firebase, Cloud Firestore
 
 deployment_and_tools:
-  - Vercel, Firebase Hosting, Streamlit Cloud
-  - Git, GitHub, VS Code, HTML, CSS`,
-    "hackathon.log": `[EVENT] BGI Hackathon 2K26 — Team TraceForce
-[TRACK] Cybersecurity, Blockchain & Trust
-[SCALE] 600+ Teams | 2,800+ Participants
-[ROLE]  Technical Research & Firebase Workflow
-[LIVE]  https://ahaarsetu-64da3.web.app
-[RANK]  2nd Position Achieved!`
+  - AWS EC2, Vercel, Firebase Hosting, Streamlit Cloud
+  - React, Git, GitHub, VS Code`,
+    "hackathon.log": `[EVENT 01] Winter Hacks 2026 — Team QueryCraft (AWS EC2)
+  [BUILD]  QURA AI (Text-to-SQL + Guardrails) | ID: 39AWN-2MJ67
+  [LIVE]   https://quraai.duckdns.org
+
+[EVENT 02] BGI Hackathon 2K26 — Team TraceForce
+  [RANK]   2nd Place / 600+ Teams (2,800+ Participants)
+  [LIVE]   https://ahaarsetu-64da3.web.app`
   },
 
   skillCategories: [
@@ -111,10 +115,18 @@ deployment_and_tools:
   skills: [
     // AI & Data (Core)
     {
+      name: "Text-to-SQL & SQL Guardrails",
+      category: "ai",
+      core: true,
+      level: 91,
+      tag: "Natural Language Queries · Read-Only Safety",
+      description: "Translating plain-language prompts into safe SQL queries with strict guardrails blocking destructive writes and SHOW commands."
+    },
+    {
       name: "Generative AI & ML Fundamentals",
       category: "ai",
       core: true,
-      level: 88,
+      level: 89,
       tag: "GenAI Concepts · ML Workflows",
       description: "Understanding generative AI architectures, machine learning fundamentals, and applying AI workflows to real-world problems."
     },
@@ -137,6 +149,14 @@ deployment_and_tools:
 
     // Backend & Databases (Core)
     {
+      name: "FastAPI & REST APIs",
+      category: "backend",
+      core: true,
+      level: 91,
+      tag: "Python APIs · Request Validation · Endpoints",
+      description: "Designing and building fast, structured REST APIs in Python connecting database layers to responsive React frontends."
+    },
+    {
       name: "PostgreSQL & MySQL",
       category: "backend",
       core: true,
@@ -145,20 +165,28 @@ deployment_and_tools:
       description: "Designing normalized multi-table schemas, writing optimized SQL queries, and powering full-cycle CRUD backends."
     },
     {
+      name: "AWS EC2 & AWS RDS",
+      category: "backend",
+      core: true,
+      level: 86,
+      tag: "Cloud Compute · Managed Relational DB",
+      description: "Deploying full-stack AI and backend services on AWS EC2 alongside managed relational databases on AWS RDS."
+    },
+    {
+      name: "Cloud Firestore & Firebase",
+      category: "backend",
+      core: true,
+      level: 89,
+      tag: "Firebase Auth · Real-Time Chat History · Hosting",
+      description: "Integrating Firebase Authentication, Cloud Firestore real-time storage, and structured backend data workflows."
+    },
+    {
       name: "Supabase & SQLAlchemy",
       category: "backend",
       core: true,
       level: 89,
       tag: "Cloud Postgres · ORM · Data Modeling",
       description: "Integrating managed PostgreSQL backends with Python applications for persistent record management."
-    },
-    {
-      name: "Firebase Workflow & Real-Time Data",
-      category: "backend",
-      core: true,
-      level: 87,
-      tag: "Database Structuring · Firebase Hosting",
-      description: "Structuring real-time cloud data workflows, backend integration strategies, and production hosting."
     },
     {
       name: "Database Design & Architecture",
@@ -171,12 +199,12 @@ deployment_and_tools:
 
     // Languages & Core CS
     {
-      name: "Python",
+      name: "Python & SQL",
       category: "languages",
       core: true,
       level: 93,
-      tag: "Primary Language · Backend & AI",
-      description: "Building database-driven backends, analytics engines, desktop GUIs (Tkinter), and deployed web apps."
+      tag: "Primary Languages · Backend, AI & Queries",
+      description: "Building FastAPI backends, Text-to-SQL pipelines, relational database workflows, analytics engines, and deployed web apps."
     },
     {
       name: "C++ & C",
@@ -197,12 +225,20 @@ deployment_and_tools:
 
     // Web & Dev Tools
     {
-      name: "Vercel, Firebase & Cloud Hosting",
+      name: "React",
+      category: "tools",
+      core: true,
+      level: 86,
+      tag: "Responsive UI · Component State · API Integration",
+      description: "Building interactive, responsive frontend interfaces wired to FastAPI REST APIs and Firebase Auth."
+    },
+    {
+      name: "Vercel, AWS EC2 & Cloud Hosting",
       category: "tools",
       core: true,
       level: 88,
-      tag: "Vercel · Firebase Hosting · Streamlit Cloud",
-      description: "Shipping static, frontend, and Python/Firebase applications from GitHub repositories to live edge deployments."
+      tag: "AWS EC2 · Vercel · Firebase Hosting · Streamlit",
+      description: "Shipping full-stack, static, and Python/Firebase applications from GitHub repositories to live production URLs."
     },
     {
       name: "Git & GitHub",
@@ -228,28 +264,28 @@ deployment_and_tools:
       title: "AI + Backend Problem Solving",
       badge: "Core Focus",
       description:
-        "Combining Generative AI concepts and Machine Learning fundamentals with solid backend workflows so intelligent features work reliably on real data."
+        "Combining Generative AI, Text-to-SQL, and SQL guardrails with FastAPI backend workflows so intelligent features run safely on real data."
     },
     {
       icon: "database",
       title: "Relational Database & SQL Craft",
       badge: "Backend Strength",
       description:
-        "Strong command over MySQL, PostgreSQL, Supabase, SQLAlchemy, and Firebase—designing structured schemas and accurate CRUD data pipelines."
+        "Strong command over MySQL, PostgreSQL, AWS RDS, Supabase, SQLAlchemy, Firebase, and Cloud Firestore—designing structured schemas and reliable CRUD pipelines."
     },
     {
       icon: "server",
       title: "End-to-End Build & Cloud Deployment",
       badge: "Builder Mindset",
       description:
-        "Taking ideas from schema design and technical research to live production hosting on Vercel, Firebase Hosting, and Streamlit Cloud."
+        "Taking products from schema design and FastAPI APIs to React/Streamlit UIs and live deployments on AWS EC2, Vercel, Firebase Hosting, and Streamlit Cloud."
     },
     {
       icon: "shield",
       title: "Community Leadership & Hackathon Grit",
       badge: "Leadership",
       description:
-        "Building the Tech Builder college community, preparing for Google & Microsoft Student Ambassador roles, and securing 2nd place among 600+ teams at BGI Hackathon 2K26."
+        "Building the Tech Builder college community, preparing for Google & Microsoft Student Ambassador roles, shipping QURA AI at Winter Hacks 2026, and securing 2nd place among 600+ teams at BGI Hackathon 2K26."
     }
   ],
 
@@ -261,6 +297,24 @@ deployment_and_tools:
   ],
 
   projects: [
+    {
+      id: "qura-ai",
+      title: "QURA AI — AI Database & Analytics Platform",
+      category: "ai",
+      featured: true,
+      summary:
+        "Full-stack Text-to-SQL platform built with Team QueryCraft for AWS Winter Hacks 2026. Lets users query databases in plain language with FastAPI backend APIs, a responsive React frontend, Firebase Auth/Firestore, and strict read-only SQL guardrails.",
+      impact: "AWS Winter Hacks 2026 · Deployed on AWS EC2 · Read-Only SQL Guardrails",
+      stack: ["FastAPI", "React", "Firebase", "Cloud Firestore", "Text-to-SQL", "SQL Guardrails", "AWS EC2"],
+      architecture: [
+        "Built FastAPI backend APIs connected to a responsive React frontend for end-to-end plain-language database querying.",
+        "Integrated Firebase Authentication and Cloud Firestore for secure sign-in and real-time chat history.",
+        "Implemented read-only SQL guardrails that block destructive writes and SHOW queries to keep database execution safe.",
+        "Deployed and submitted on AWS EC2 for Winter Hacks (Bharat Builds Tour, Event 03) by WeMakeDevs & AWS Builder Center."
+      ],
+      github: "https://github.com/pateldeepali2008-cmd/Query-Craft",
+      demo: "https://quraai.duckdns.org"
+    },
     {
       id: "aaharsetu",
       title: "Aaharsetu — AI-Driven Solution",
@@ -319,7 +373,15 @@ deployment_and_tools:
 
   achievements: [
     {
-      year: "2026",
+      year: "Dec 2026",
+      badge: "Certificate ID: 39AWN-2MJ67",
+      title: "Winter Hacks — Bharat Builds Tour (Event 03)",
+      organization: "WeMakeDevs × AWS Builder Center · Team QueryCraft",
+      description:
+        "Participated in Winter Hacks (December 17–20, 2026) and built & submitted QURA AI—a full-stack Text-to-SQL platform with read-only SQL guardrails deployed on AWS EC2."
+    },
+    {
+      year: "May 2026",
       badge: "2nd Position · 600+ Teams",
       title: "2nd Place — BGI Hackathon 2K26",
       organization: "Cybersecurity, Blockchain & Trust Domain · Team TraceForce",
@@ -348,7 +410,7 @@ deployment_and_tools:
       title: "B.Tech in Computer Science & Engineering (7.81 CGPA)",
       organization: "Sushila Devi Bansal College of Technology",
       description:
-        "Building strong core computer science foundations in Data Structures & Algorithms, OOP, C++, Python, and Database Management Systems while deploying live apps across Vercel, Firebase Hosting, and Streamlit Cloud."
+        "Building strong core computer science foundations in Data Structures & Algorithms, OOP, C++, Python, and Database Management Systems while deploying live apps across AWS EC2, Vercel, Firebase Hosting, and Streamlit Cloud."
     }
   ]
 };

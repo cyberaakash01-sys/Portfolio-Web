@@ -1766,6 +1766,10 @@ html[data-theme="light"] .form-status.error {
   transition: transform 0.28s var(--ease-out-expo), box-shadow 0.28s ease;
 }
 
+.whatsapp-fab[hidden] {
+  display: none;
+}
+
 .whatsapp-fab::before {
   content: "";
   position: absolute;

@@ -425,30 +425,22 @@
 
   /* ---------------- Contact, Profiles & Footer ---------------- */
   const emailLink = document.getElementById("contactEmailLink");
-  emailLink.href = `mailto:${profile.email}`;
-  emailLink.textContent = profile.email;
+  if (emailLink) {
+    emailLink.href = `mailto:${profile.email}`;
+    emailLink.textContent = profile.email;
+  }
 
-  const phoneLink = document.getElementById("contactPhoneLink");
-  phoneLink.href = `tel:${profile.phoneRaw}`;
-  phoneLink.textContent = profile.phone;
-
-  document.getElementById("copyEmailBtn").addEventListener("click", async () => {
-    try {
-      await navigator.clipboard.writeText(profile.email);
-      showToast("Email copied to clipboard!");
-    } catch {
-      showToast(`Email: ${profile.email}`);
-    }
-  });
-
-  document.getElementById("copyPhoneBtn").addEventListener("click", async () => {
-    try {
-      await navigator.clipboard.writeText(profile.phoneRaw);
-      showToast("Phone number copied to clipboard!");
-    } catch {
-      showToast(`Phone: ${profile.phone}`);
-    }
-  });
+  const copyEmailBtn = document.getElementById("copyEmailBtn");
+  if (copyEmailBtn) {
+    copyEmailBtn.addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText(profile.email);
+        showToast("Email copied to clipboard!");
+      } catch {
+        showToast(`Email: ${profile.email}`);
+      }
+    });
+  }
 
   document.getElementById("contactSocialCards").innerHTML = `
     <a href="${escapeHtml(profile.socials.github)}" target="_blank" rel="noopener noreferrer" class="glass-card spotlight-card social-card-link">
@@ -491,11 +483,17 @@
   `;
 
   const whatsappFab = document.getElementById("whatsappFab");
-  if (whatsappFab && profile.phoneRaw) {
-    const cleanDigits = profile.phoneRaw.replace(/\D/g, "");
-    const waNumber = cleanDigits.length === 10 ? `91${cleanDigits}` : cleanDigits;
-    const prefill = encodeURIComponent(`Hi ${profile.name.split(" ")[0]}, I visited your portfolio and would like to connect!`);
-    whatsappFab.href = `https://wa.me/${waNumber}?text=${prefill}`;
+  const cleanPhoneDigits = String(profile.phoneRaw || "").replace(/\D/g, "");
+  if (whatsappFab) {
+    if (cleanPhoneDigits) {
+      const waNumber = cleanPhoneDigits.length === 10 ? `91${cleanPhoneDigits}` : cleanPhoneDigits;
+      const prefill = encodeURIComponent(`Hi ${profile.name.split(" ")[0]}, I visited your portfolio and would like to connect!`);
+      whatsappFab.href = `https://wa.me/${waNumber}?text=${prefill}`;
+      whatsappFab.hidden = false;
+    } else {
+      whatsappFab.hidden = true;
+      whatsappFab.removeAttribute("href");
+    }
   }
 
   const contactForm = document.getElementById("contactForm");
@@ -604,7 +602,8 @@
         showToast("Could not send directly — see details below.");
         if (formStatus) {
           const reason = msg ? `${escapeHtml(msg)} ` : "";
-          formStatus.innerHTML = `${reason}<a href="${mailtoUrl}">Click here to send via your email app</a> or message on WhatsApp.`;
+          const whatsappNote = cleanPhoneDigits ? " or message on WhatsApp." : ".";
+          formStatus.innerHTML = `${reason}<a href="${mailtoUrl}">Click here to send via your email app</a>${whatsappNote}`;
           formStatus.classList.add("error");
           formStatus.hidden = false;
         }
