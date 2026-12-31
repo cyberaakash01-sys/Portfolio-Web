@@ -42,18 +42,18 @@ https://aakashportfolioweb.vercel.app/
 ## Tech Stack
 - **Frontend:** HTML5, CSS3, JavaScript (ES6+), React (featured in projects)
 - **Backend & AI:** Python, FastAPI, REST APIs, Text-to-SQL, SQL Guardrails, SQLAlchemy
-- **Databases & Cloud:** PostgreSQL, MySQL, AWS RDS, AWS EC2, Supabase, Firebase, Cloud Firestore, Vercel, Streamlit Cloud
+- **Databases & Cloud:** PostgreSQL, MySQL, AWS RDS, Supabase, Firebase, Cloud Firestore, Vercel, Streamlit Cloud
 
 ## Featured Projects
 
-- **[QURA AI — AI Database & Analytics Platform](https://quraai.duckdns.org)** ([GitHub](https://github.com/pateldeepali2008-cmd/Query-Craft)) — Full-stack Text-to-SQL platform built with Team QueryCraft for AWS Winter Hacks 2026 (`FastAPI`, `React`, `Firebase Auth`, `Cloud Firestore`, read-only `SQL Guardrails`, deployed on `AWS EC2`).
+- **[QURA AI — AI Database & Analytics Platform](https://quraai.duckdns.org)** ([GitHub](https://github.com/pateldeepali2008-cmd/Query-Craft)) — Full-stack Text-to-SQL platform built with Team QueryCraft for AWS Winter Hacks 2026 (`FastAPI`, `React`, `Firebase Auth`, `Cloud Firestore`, read-only `SQL Guardrails`).
 - **[Aaharsetu — AI-Driven Solution](https://ahaarsetu-64da3.web.app)** — Real-time Firebase workflow and AI-driven solution built with Team TraceForce (**2nd Place** among 600+ teams at **BGI Hackathon 2K26**).
 - **[MST Marks Analyzer](https://mstmarksanalyzer-m0p7.streamlit.app)** ([GitHub](https://github.com/cyberaakash01-sys/MST_Marks_Analyzer)) — Student marks management and analytics app built with `Python`, `Streamlit`, `Supabase`, `PostgreSQL`, and `Pandas`.
 - **[Car Showroom Management System](https://github.com/cyberaakash01-sys/Car_Showroom_DBMS)** — Relational database-driven management system using `Python`, `MySQL`, `Tkinter`, `Pandas`, and `Matplotlib`.
 
 ## Key Achievements & Milestones
 
-- **Winter Hacks — Bharat Builds Tour (Event 03) (Dec 2026)**: Built and submitted **QURA AI** on AWS EC2 with Team QueryCraft (`WeMakeDevs × AWS Builder Center`, Certificate ID: `39AWN-2MJ67`).
+- **Winter Hacks — Bharat Builds Tour (Event 03) (Dec 2026)**: Built **QURA AI** with Team QueryCraft for the team hackathon submission (`WeMakeDevs × AWS Builder Center`, Certificate ID: `39AWN-2MJ67`).
 - **2nd Place — BGI Hackathon 2K26 (May 2026)**: Secured 2nd position among 600+ teams (2,800+ participants) under Cybersecurity, Blockchain & Trust with Team TraceForce.
 
 ## Project Overview and Purpose

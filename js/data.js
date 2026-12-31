@@ -22,13 +22,14 @@ window.PORTFOLIO_DATA = {
       "Computer Science undergraduate who builds full-stack and AI-powered applications from scratch—from database design and FastAPI backend APIs to responsive user interfaces. Experienced in shipping under hackathon pressure with a 2nd-place finish among 600+ teams.",
     aboutExtended: [
       "I am a Computer Science Engineering undergraduate at Sushila Devi Bansal College of Technology (2025–2029, 7.81 CGPA in 1st year) focused on Artificial Intelligence, Backend Engineering, and Data Engineering—looking for internships and entry-level engineering roles.",
-      "Skilled in Python, C++, SQL, FastAPI, React, MySQL, PostgreSQL, AWS RDS, Supabase, Firebase, and Cloud Firestore. I build end-to-end systems like QURA AI (Text-to-SQL with read-only SQL guardrails on AWS EC2 for AWS Winter Hacks 2026) and secured 2nd Place among 600+ teams (2,800+ participants) at BGI Hackathon 2K26 with Team TraceForce.",
+      "Skilled in Python, C++, SQL, FastAPI, React, MySQL, PostgreSQL, AWS RDS, Supabase, Firebase, and Cloud Firestore. I build end-to-end systems like QURA AI (Text-to-SQL with read-only SQL guardrails for AWS Winter Hacks 2026) and secured 2nd Place among 600+ teams (2,800+ participants) at BGI Hackathon 2K26 with Team TraceForce.",
       "Beyond coursework, I am building the Tech Builder student community at my college to help peers learn AI and backend development, actively preparing for Google & Microsoft Student Ambassador programs, and participating in developer events such as GDG Indore 2026."
     ],
     phone: "",
     phoneRaw: "8602887719",
     showPhoneInContact: false,
     email: "tumpasamai7@gmail.com",
+    resumeUrl: "assets/Aakash_Samai_Resume.pdf",
     // Optional: get a free key at https://web3forms.com (works on localhost & Vercel).
     // Leave empty "" to use FormSubmit (works once hosted on a live URL like Vercel).
     web3formsAccessKey: "",
@@ -76,8 +77,8 @@ window.PORTFOLIO_DATA = {
     "Artificial Intelligence & ML",
     "Backend & Database Engineering"
   ],
-  "Latest_Build": "QURA AI (Text-to-SQL on AWS EC2)",
-  "Community": "Building Tech Builder @ Sushila Devi Bansal College",
+  "Latest_Build": "QURA AI (Text-to-SQL & Voice BI)",
+  "Community": "Building Campus Tech Community @ Sushila Devi Bansal College",
   "Ambassador_prep": ["Google", "Microsoft"],
   "GitHub": "cyberaakash01-sys",
   "X": "@Akash_18s",
@@ -93,9 +94,9 @@ backend_and_databases:
   - Supabase, Firebase, Cloud Firestore
 
 deployment_and_tools:
-  - AWS EC2, Vercel, Firebase Hosting, Streamlit Cloud
+  - Vercel, Firebase Hosting, Streamlit Cloud
   - React, Git, GitHub, VS Code`,
-    "hackathon.log": `[EVENT 01] Winter Hacks 2026 — Team QueryCraft (AWS EC2)
+    "hackathon.log": `[EVENT 01] Winter Hacks 2026 — Team QueryCraft (AWS Builder Center)
   [BUILD]  QURA AI (Text-to-SQL + Guardrails) | ID: 39AWN-2MJ67
   [LIVE]   https://quraai.duckdns.org
 
@@ -165,12 +166,12 @@ deployment_and_tools:
       description: "Designing normalized multi-table schemas, writing optimized SQL queries, and powering full-cycle CRUD backends."
     },
     {
-      name: "AWS EC2 & AWS RDS",
+      name: "AWS RDS",
       category: "backend",
       core: true,
       level: 86,
-      tag: "Cloud Compute · Managed Relational DB",
-      description: "Deploying full-stack AI and backend services on AWS EC2 alongside managed relational databases on AWS RDS."
+      tag: "Managed Cloud Relational DB · PostgreSQL & MySQL",
+      description: "Integrating backend applications with managed relational databases on AWS RDS for structured storage and SQL querying."
     },
     {
       name: "Cloud Firestore & Firebase",
@@ -233,12 +234,12 @@ deployment_and_tools:
       description: "Building interactive, responsive frontend interfaces wired to FastAPI REST APIs and Firebase Auth."
     },
     {
-      name: "Vercel, AWS EC2 & Cloud Hosting",
+      name: "Vercel, Firebase & Cloud Hosting",
       category: "tools",
       core: true,
       level: 88,
-      tag: "AWS EC2 · Vercel · Firebase Hosting · Streamlit",
-      description: "Shipping full-stack, static, and Python/Firebase applications from GitHub repositories to live production URLs."
+      tag: "Vercel · Firebase Hosting · Streamlit Cloud",
+      description: "Shipping static, frontend, and Python/Firebase applications from GitHub repositories to live production URLs."
     },
     {
       name: "Git & GitHub",
@@ -278,7 +279,7 @@ deployment_and_tools:
       title: "End-to-End Build & Cloud Deployment",
       badge: "Builder Mindset",
       description:
-        "Taking products from schema design and FastAPI APIs to React/Streamlit UIs and live deployments on AWS EC2, Vercel, Firebase Hosting, and Streamlit Cloud."
+        "Taking products from schema design and FastAPI APIs to React/Streamlit UIs and live deployments on Vercel, Firebase Hosting, and Streamlit Cloud."
     },
     {
       icon: "shield",
@@ -304,13 +305,13 @@ deployment_and_tools:
       featured: true,
       summary:
         "Full-stack Text-to-SQL platform built with Team QueryCraft for AWS Winter Hacks 2026. Lets users query databases in plain language with FastAPI backend APIs, a responsive React frontend, Firebase Auth/Firestore, and strict read-only SQL guardrails.",
-      impact: "AWS Winter Hacks 2026 · Deployed on AWS EC2 · Read-Only SQL Guardrails",
-      stack: ["FastAPI", "React", "Firebase", "Cloud Firestore", "Text-to-SQL", "SQL Guardrails", "AWS EC2"],
+      impact: "AWS Winter Hacks 2026 · Team QueryCraft · Read-Only SQL Guardrails",
+      stack: ["FastAPI", "React", "Firebase", "Cloud Firestore", "Text-to-SQL", "SQL Guardrails"],
       architecture: [
         "Built FastAPI backend APIs connected to a responsive React frontend for end-to-end plain-language database querying.",
         "Integrated Firebase Authentication and Cloud Firestore for secure sign-in and real-time chat history.",
         "Implemented read-only SQL guardrails that block destructive writes and SHOW queries to keep database execution safe.",
-        "Deployed and submitted on AWS EC2 for Winter Hacks (Bharat Builds Tour, Event 03) by WeMakeDevs & AWS Builder Center."
+        "Built and submitted with Team QueryCraft for Winter Hacks (Bharat Builds Tour, Event 03) by WeMakeDevs & AWS Builder Center (team AWS EC2 event submission)."
       ],
       github: "https://github.com/pateldeepali2008-cmd/Query-Craft",
       demo: "https://quraai.duckdns.org"
@@ -378,7 +379,7 @@ deployment_and_tools:
       title: "Winter Hacks — Bharat Builds Tour (Event 03)",
       organization: "WeMakeDevs × AWS Builder Center · Team QueryCraft",
       description:
-        "Participated in Winter Hacks (December 17–20, 2026) and built & submitted QURA AI—a full-stack Text-to-SQL platform with read-only SQL guardrails deployed on AWS EC2."
+        "Participated in Winter Hacks (December 17–20, 2026) with Team QueryCraft, building QURA AI—a full-stack Text-to-SQL platform with read-only SQL guardrails (team AWS EC2 hackathon submission)."
     },
     {
       year: "May 2026",
@@ -410,7 +411,7 @@ deployment_and_tools:
       title: "B.Tech in Computer Science & Engineering (7.81 CGPA)",
       organization: "Sushila Devi Bansal College of Technology",
       description:
-        "Building strong core computer science foundations in Data Structures & Algorithms, OOP, C++, Python, and Database Management Systems while deploying live apps across AWS EC2, Vercel, Firebase Hosting, and Streamlit Cloud."
+        "Building strong core computer science foundations in Data Structures & Algorithms, OOP, C++, Python, and Database Management Systems while deploying live apps across Vercel, Firebase Hosting, and Streamlit Cloud."
     }
   ]
 };

@@ -108,6 +108,11 @@
   document.getElementById("footerName").textContent = profile.name;
   document.getElementById("footerYear").textContent = new Date().getFullYear();
 
+  const heroResumeBtn = document.getElementById("heroResumeBtn");
+  if (heroResumeBtn && profile.resumeUrl) {
+    heroResumeBtn.href = profile.resumeUrl;
+  }
+
   const heroSocialsEl = document.getElementById("heroSocials");
   heroSocialsEl.innerHTML = `
     <a href="${escapeHtml(profile.socials.github)}" target="_blank" rel="noopener noreferrer" class="social-pill">
